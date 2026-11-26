@@ -18,7 +18,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
-// `@JavaExport(false)` keeps Swift-only members out of the Kotlin API without failing the build.
+// `@JavaIgnore` keeps Swift-only members out of the Kotlin API without failing the build.
 class ExportControlTest {
     @Test
     fun exportedMembersStay() {

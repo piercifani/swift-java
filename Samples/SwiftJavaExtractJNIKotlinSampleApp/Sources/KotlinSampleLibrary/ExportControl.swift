@@ -14,7 +14,7 @@
 
 import SwiftJava
 
-/// A public type whose Swift-only helpers stay out of the Kotlin API. Without `@JavaExport(false)`,
+/// A public type whose Swift-only helpers stay out of the Kotlin API. Without `@JavaIgnore`,
 /// the tuple and `Any` members would be skipped declarations and fail this sample's build.
 public struct SessionInfo {
   public var userName: String
@@ -23,7 +23,7 @@ public struct SessionInfo {
     self.userName = userName
   }
 
-  @JavaExport(false)
+  @JavaIgnore
   public func debugPairs() -> [(Int64, String)] {
     [(1, userName)]
   }
@@ -34,7 +34,7 @@ public struct SessionInfo {
   }
 }
 
-@JavaExport(false)
+@JavaIgnore
 extension SessionInfo {
   public var debugDump: [String: Any] {
     ["userName": userName]
